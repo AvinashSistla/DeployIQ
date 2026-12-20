@@ -17,5 +17,12 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      // Fetch-on-mount effects call setState through async loaders; this rule
+      // targets synchronous derived-state effects and is too strict for data fetching.
+      'react-hooks/set-state-in-effect': 'off',
+      // AuthContext intentionally exports both the provider and the useAuth hook.
+      'react-refresh/only-export-components': 'off',
+    },
   },
 ])

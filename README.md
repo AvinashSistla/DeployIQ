@@ -524,20 +524,6 @@ docker compose down -v            # stop and remove MongoDB data
 - The frontend image is built with `VITE_API_URL=/api`; Nginx proxies API requests to the `server` container, so the browser only needs access to port `3000`.
 - `CLIENT_URL` defaults to `http://localhost:3000` in Compose. Change it if you expose the frontend on a different origin.
 
----
-
-## Screenshots
-
-> Add screenshots of the running app to `docs/screenshots/` and reference them here.
-
-| Screen | Preview |
-| --- | --- |
-| Login | `docs/screenshots/login.png` |
-| Dashboard | `docs/screenshots/dashboard.png` |
-| Projects | `docs/screenshots/projects.png` |
-| Deployment details | `docs/screenshots/deployment-details.png` |
-| Deployment logs | `docs/screenshots/logs.png` |
-| AI error analysis | `docs/screenshots/ai-analysis.png` |
 
 ---
 
